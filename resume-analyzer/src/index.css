@@ -1,0 +1,31 @@
+body{
+  background:#f4f6f9;
+  font-family: Arial, sans-serif;
+}
+
+.card{
+  border:none;
+  border-radius:15px;
+}
+
+h1{
+  font-weight:bold;
+  color:#333;
+}
+
+button{
+  padding:10px 20px;
+  cursor:pointer;
+}
+.progress{
+  border-radius:20px;
+}
+
+.progress-bar{
+  font-weight:bold;
+}
+
+.badge{
+  font-size:14px;
+  padding:8px 12px;
+}
